@@ -30,6 +30,9 @@ define config.version = "1.0"
 ## triple-quotes, and leave a blank line between paragraphs.
 
 define gui.about = _p("""
+    Sebuah kisah visual novel misteri-psikologis di balik hujan pukul 11:11 malam di Kafe Eleven.
+
+    Setiap pilihan, detail petunjuk, dan kepercayaan yang kamu bangun di setiap babak akan menentukan akhir dari malam panjang bersama Nara dan Arsen.
 """)
 
 
@@ -62,7 +65,11 @@ define config.has_voice = True
 ## the player is at the main menu. This file will continue playing into the
 ## game, until it is stopped or another file is played.
 
-# define config.main_menu_music = "main-menu-theme.ogg"
+define config.default_music_volume = 0.7
+define config.default_sfx_volume = 0.7
+define config.default_voice_volume = 1.0
+
+define config.main_menu_music = "audio/BGM/zephiramusic-lofi-loop-589689.mp3"
 
 
 ## Transitions #################################################################
@@ -120,13 +127,13 @@ define config.window_hide_transition = Dissolve(.2)
 ## Controls the default text speed. The default, 0, is infinite, while any other
 ## number is the number of characters per second to type out.
 
-default preferences.text_cps = 0
+default preferences.text_cps = 50
 
 
 ## The default auto-forward delay. Larger numbers lead to longer waits, with 0
 ## to 30 being the valid range.
 
-default preferences.afm_time = 15
+default preferences.afm_time = 2.0
 
 
 ## Save directory ##############################################################
